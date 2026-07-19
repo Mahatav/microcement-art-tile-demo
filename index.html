@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Microcement &amp; Art Tile DM | Seamless Surfaces, Kelowna BC</title>
+<meta name="description" content="Microcement & Art Tile DM — seamless microcement finishes and decorative tile work in Kelowna, BC. Demo concept site." />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+:root{--ink:#1C1B1A;--paper:#F4F2EE;--stone:#8A8378;--accent:#C05621;--line:rgba(28,27,26,.12);}
+*{box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{margin:0;font-family:'Inter',sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-weight:300;}
+h1,h2,h3{font-family:'Archivo',sans-serif;margin:0 0 .5em;}
+img{display:block;max-width:100%;}
+.demo-banner{background:var(--accent);color:#fff;text-align:center;font-size:13px;padding:9px 16px;font-weight:600;}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px;}
+header{position:sticky;top:0;background:rgba(244,242,238,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:30;}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;}
+.logo{font-family:'Archivo',sans-serif;font-weight:800;font-size:19px;letter-spacing:.01em;text-decoration:none;color:var(--ink);}
+.logo span{color:var(--accent);}
+nav a.cta{text-decoration:none;}
+.btn{display:inline-flex;align-items:center;background:var(--ink);color:#fff;font-weight:600;font-size:14px;letter-spacing:.03em;padding:14px 28px;text-decoration:none;cursor:pointer;border:1px solid var(--ink);transition:background .2s,color .2s;font-family:'Inter',sans-serif;}
+.btn:hover{background:var(--accent);border-color:var(--accent);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+.hero{position:relative;min-height:82vh;display:flex;align-items:flex-end;overflow:hidden;padding:0;}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,18,16,.8),rgba(20,18,16,.25) 55%);}
+.hero-inner{position:relative;z-index:2;padding:0 28px 64px;width:100%;color:#fff;}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4.4rem);font-weight:800;line-height:1.02;max-width:16ch;margin-bottom:18px;}
+.hero p{font-size:18px;max-width:46ch;color:rgba(255,255,255,.85);margin:0 0 30px;}
+section{padding:84px 0;}
+.eyebrow{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+.svc{background:var(--paper);padding:36px 30px;}
+.svc h3{font-size:19px;font-weight:700;}
+.svc p{margin:0;font-size:15px;color:rgba(28,27,26,.65);}
+.svc .num{font-family:'Archivo',sans-serif;font-weight:800;font-size:14px;color:var(--stone);display:block;margin-bottom:16px;}
+.gallery{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;}
+.gallery img{width:100%;height:100%;object-fit:cover;min-height:260px;}
+.gallery .col{display:grid;gap:18px;}
+.quote-form{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;background:var(--ink);color:#fff;padding:64px;}
+.quote-form h2{color:#fff;font-size:clamp(1.7rem,3vw,2.4rem);}
+.quote-form p{color:rgba(255,255,255,.7);font-size:15px;}
+.qlist{list-style:none;padding:0;margin:22px 0 0;}
+.qlist li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:15px;display:flex;gap:12px;}
+.qlist li::before{content:"—";color:var(--accent);}
+form label{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px;color:rgba(255,255,255,.7);}
+form input,form select,form textarea{width:100%;padding:13px 15px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;font-family:'Inter',sans-serif;font-size:15px;margin-bottom:18px;}
+form input:focus,form select:focus,form textarea:focus{outline:2px solid var(--accent);}
+form select option{color:var(--ink);}
+.ok{display:none;background:rgba(192,86,33,.2);border:1px solid var(--accent);padding:16px;font-size:14px;margin-bottom:18px;}
+.contact-strip{text-align:center;}
+.contact-strip .phone{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.6rem);color:var(--ink);text-decoration:none;}
+footer{padding:48px 0 36px;text-align:center;border-top:1px solid var(--line);font-size:13px;color:rgba(28,27,26,.6);}
+footer .fine{font-size:11px;max-width:60ch;margin:12px auto 0;color:rgba(28,27,26,.45);}
+@media (max-width:860px){.services{grid-template-columns:1fr;}.gallery{grid-template-columns:1fr;}.quote-form{grid-template-columns:1fr;padding:36px;}}
+</style>
+</head>
+<body>
+<div class="demo-banner">DEMO CONCEPT SITE — a design sample built for Microcement &amp; Art Tile DM, not yet live for the business</div>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">MICROCEMENT <span>&amp;</span> ART TILE DM</a>
+  <a class="cta btn" href="#quote" style="padding:11px 22px;">Get a Quote</a>
+</nav></div></header>
+
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1800&q=80&auto=format&fit=crop" alt="Modern interior with seamless concrete-finish walls" />
+  <div class="hero-inner wrap">
+    <span class="eyebrow" style="color:#E8B478;">Kelowna, BC</span>
+    <h1>Seamless surfaces. No grout lines. No compromises.</h1>
+    <p>Microcement &amp; Art Tile DM brings European microcement finishes and decorative tile work to Kelowna homes — floors, walls, showers, and feature surfaces.</p>
+    <a class="btn" href="#quote" style="background:#fff;color:var(--ink);border-color:#fff;">Request a free quote</a>
+  </div>
+</section>
+
+<div class="wrap">
+<section>
+  <span class="eyebrow">What we do</span>
+  <h2 style="font-size:clamp(1.8rem,3vw,2.5rem);max-width:20ch;">Three ways to transform a surface</h2>
+  <div class="services" style="margin-top:40px;">
+    <div class="svc"><span class="num">01</span><h3>Microcement floors &amp; walls</h3><p>A continuous, joint-free finish over almost any existing surface — concrete look without the demolition.</p></div>
+    <div class="svc"><span class="num">02</span><h3>Bathrooms &amp; showers</h3><p>Waterproof microcement wet rooms: no grout to scrub, no tiles to crack, one clean surface.</p></div>
+    <div class="svc"><span class="num">03</span><h3>Decorative art tile</h3><p>Feature walls and backsplashes with hand-set decorative tile, when the design calls for pattern.</p></div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <span class="eyebrow">Recent work</span>
+  <div class="gallery" style="margin-top:24px;">
+    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1000&q=75&auto=format&fit=crop" alt="Microcement bathroom finish" />
+    <div class="col">
+      <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=700&q=75&auto=format&fit=crop" alt="Textured wall surface detail" />
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700&q=75&auto=format&fit=crop" alt="Open living space with seamless floor" />
+    </div>
+  </div>
+  <p style="font-size:13px;color:rgba(28,27,26,.5);margin-top:14px;">Placeholder photography for this demo — the live site would feature the company's own completed projects.</p>
+</section>
+
+<section id="quote" style="padding-top:0;">
+  <div class="quote-form">
+    <div>
+      <span class="eyebrow">Free quote</span>
+      <h2>Tell us about your surface</h2>
+      <p>Send a few details and we'll come back with a ballpark, usually within a day. Site visits are free within Kelowna.</p>
+      <ul class="qlist">
+        <li>Serving Kelowna and the Central Okanagan</li>
+        <li>Licensed City of Kelowna contractor (#4101633)</li>
+        <li>Call or text: 514-826-7733</li>
+      </ul>
+    </div>
+    <div>
+      <div class="ok" id="ok">Thanks — your quote request is in. We'll be in touch within a day. <em>(Demo form — nothing was actually sent.)</em></div>
+      <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+        <label for="name">Name</label><input id="name" required />
+        <label for="phone">Phone or email</label><input id="phone" required />
+        <label for="proj">Project type</label>
+        <select id="proj" required><option value="">Choose…</option><option>Floor</option><option>Bathroom / shower</option><option>Feature wall</option><option>Decorative tile</option><option>Not sure yet</option></select>
+        <label for="details">Rough size &amp; details</label><textarea id="details" rows="3" placeholder="e.g. 200 sq ft main floor, currently laminate"></textarea>
+        <button class="btn" type="submit" style="width:100%;justify-content:center;background:var(--accent);border-color:var(--accent);">Request my quote</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="contact-strip" style="padding-top:0;">
+  <span class="eyebrow">Prefer to talk?</span>
+  <a class="phone" href="tel:5148267733">514-826-7733</a>
+</section>
+</div>
+
+<footer><div class="wrap">
+  <p>&copy; 2026 Microcement &amp; Art Tile DM — demo site created as a design sample.</p>
+  <p class="fine">This concept site was put together by a local web design service as an unsolicited sample. Not affiliated with or endorsed by Microcement &amp; Art Tile DM. If you'd rather not be contacted again about this, just reply and let us know.</p>
+</div></footer>
+</body>
+</html>
